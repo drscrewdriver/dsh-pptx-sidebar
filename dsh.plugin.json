@@ -8,7 +8,7 @@
   },
   "license": "MIT",
   "engines": {
-    "dsh": ">=0.2.0-rc.1 <0.2.1-0"
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
   },
   "contributes": {
     "tools": [],
