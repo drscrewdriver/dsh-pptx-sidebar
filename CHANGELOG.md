@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.2 (2026-12-13)
+
+**三个 0.3 换血面全清，声明抬到 0.3.0-rc.1。**
+
+- 三问实测：无 useAnchoredPosition 命中、无包根 / /client 导入、无 Session 构造 / exec.parent / sessionActivities 命中。
+- engines.dsh、client-locale 等 peer 与 dsh.plugin.json 各 1 处抬到 <0.4.0-0。
+
 ## 0.3.1
 
 - 设置面新增 star 快车道行（单源 _tools/star-row 生成，10 语；GitHub 单色图标 + 仓库直达链接 + 一句工程话术，整行可点，无弹窗无打断）。
