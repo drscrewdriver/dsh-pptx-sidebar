@@ -1,6 +1,6 @@
 {
   "name": "dsh-pptx-sidebar",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "DSH web plugin (dsh-better-sidebar consumer): render .pptx decks as a readable structured view in the right sidebar — slide list (in deck order, not filename order), text with bullet levels, speaker notes, inline pictures — with a circuit breaker so no deck can freeze the tab. Reading view, not a slide reproduction.",
   "type": "module",
   "main": "lib/index.mjs",
@@ -63,11 +63,11 @@
   },
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+    "dsh": ">=0.2.0-rc.1 <0.5.0-0"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
-    "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.1 <0.5.0-0",
     "dsh-better-sidebar": ">=0.18.1",
     "react": "^18.2.0 || ^19.0.0"
   },
